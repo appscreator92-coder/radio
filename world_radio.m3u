@@ -1475,6 +1475,8 @@ https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/
 https://servidor1.hostradios.com:8132/stream
 #EXTINF:-1 group-title="Argentina" tvg-logo="https://glamfm.com.ar/wp-content/uploads/2024/06/cropped-android-icon-192x192-1-180x180.png",AR | GLAM FM
 https://streaming2.locucionar.com/proxy/glam963?mp=/stream
+#EXTINF:-1 group-title="Argentina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",AR | GOLANDPOP
+https://media.nexxisgroup.com.ar:8441/stream
 #EXTINF:-1 group-title="Argentina" tvg-logo="https://www.be-goldenwings.com/Images/logob.png",AR | Golden Wings
 https://centova.servidoraweb.net:9079/stream
 #EXTINF:-1 group-title="Argentina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",AR | Good Radio
@@ -2721,8 +2723,6 @@ https://server.laradio.online/proxy/delcia_karamoschon?mp=/stream&1692351094586
 https://node-33.zeno.fm/urmfkad2em0uv
 #EXTINF:-1 group-title="Argentina" tvg-logo="https://rpmhitsradio.blogspot.com/favicon.ico",AR | RPM Oldies & Retro Hits
 https://radios.solumedia.com/6118/stream
-#EXTINF:-1 group-title="Argentina" tvg-logo="https://sembradoresenelcamino.argentinastream.com/logos/logo.png",AR | Sembradores Del Camino
-https://server.radiostreaming.com.ar/8426/stream/;type=mp3
 #EXTINF:-1 group-title="Armenia" tvg-logo="https://armenianbiblestudy.com/wp-content/uploads/2021/07/ABS-Logo.png",AM | Armenian Bible Study Radio
 https://ssl.nexuscast.com:8082/stream?type=http&nocache=30722
 #EXTINF:-1 group-title="Armenia" tvg-logo="http://bashde.org/favicon.ico",AM | Armenian Christian Radio - Bashde Radio
@@ -5299,6 +5299,8 @@ https://edge68.streamonkey.net/antschlager-live
 https://laut.fm/schwendermarkt
 #EXTINF:-1 group-title="Austria" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",AT | Servus Radio
 https://streams.radio.co/sd1bcd1376/listen
+#EXTINF:-1 group-title="Austria" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",AT | Servus Radio
+https://servusradio.at/radiochannel/servusradio/
 #EXTINF:-1 group-title="Austria" tvg-logo="https://sinfonia.ruthner.at/sinfonia-technica/cover.jpg",AT | Sinfonia Radio - Sinfonia Technica
 https://sinfonia.ruthner.at/radio
 #EXTINF:-1 group-title="Austria" tvg-logo="https://sinfonia.ruthner.at/sinfonia-technica/cover.jpg",AT | Sinfonia Technica – Rewiring Classics Radio
@@ -6801,6 +6803,8 @@ http://big1.bigportal.ba:8100/big1
 https://www.surfmusik.de/m3u/radio-big-2,17485.m3u
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://bigportal.ba/wp-content/uploads/2023/09/cropped-big-1-180x180.png",BA | Big Radio 4 Domaćica
 http://domacica.bigportal.ba:8100/domacica
+#EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | BIG Radio Rock
+http://big-rock.bigportal.ba:8100/rock
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Day Dee Eurodance Radio
 http://daydeeeurodance.stream.laut.fm/daydeeeurodance
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://ibb.co/Y7hTdMtc",BA | Esoterica Radio S1
@@ -6933,6 +6937,8 @@ https://webtvstream.bhtelecom.ba/radio_hit_fm.m3u8
 https://stream1.srvnetplus.com:18102/
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Radio Kameleon
 https://webtvstream.bhtelecom.ba/radio_kameleon.m3u8
+#EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Radio Kameleon
+https://radiokameleon.radioca.st/
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | RADIO KISS KISELJAK
 http://stream.kissfm.ba:8010/live
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Radio Ključ
@@ -6951,6 +6957,8 @@ https://team-data.ba:9032//;
 https://team-data.ba:9032/play?sid=1&t=1781439858301
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://radiom.ba/assets/storage/photos/shares/radio-m-plus.png",BA | Radio M plus
 https://team-data.ba:10000/stream
+#EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Radio M Plus
+https://team-data.ba:10000/
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Radio Magic
 http://stream.iradio.pro:8034/radiomagic
 #EXTINF:-1 group-title="Bosnia And Herzegovina" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BA | Radio Magic Milići
@@ -7245,6 +7253,8 @@ http://www.appradio.app:8137/live
 https://azura.ez1fm.com/listen/arara_azul/radio.mp3?ver=642094
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BR | Arara Azul FM
 https://azura.ez1fm.com/listen/arara_azul/radio.mp3
+#EXTINF:-1 group-title="Brazil" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BR | As bb Radio
+https://derlei-bots.vanderlei-higinno2.chatgpt.site/api/listen/724303f3f3f54142886c1e5838214f7b/radio.mp3
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://cdn.voxapps.app/emissoras/aspectogospel.png",BR | Aspecto Gospel
 https://radiosnet.site/stream/radioaspectogospel
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://cdn.voxapps.app/emissoras/ativagospel.png",BR | Ativa Gospel
@@ -8521,6 +8531,8 @@ https://radiobraganews.tatocando.com.br/stream.mp3
 https://stm11.srvstm.com:6798/stream
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://img.radios.com.br/radio/lg/radio63689_1524753430.jpeg",BR | Rádio Brasil de Fato
 https://s09.hstbr.net:8238/live
+#EXTINF:-1 group-title="Brazil" tvg-logo="https://img.radios.com.br/radio/lg/radio119124_1649700024.jpg",BR | Rádio Brasil Forró
+https://stm10.xcast.com.br:9296/stream
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://img.radios.com.br/radio/lg/radio10493_1579084852.jpg",BR | Rádio Brasil Novo 94.3 FM
 https://stm10.virtualcast.com.br:8464/rbnjaraguasul
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://spaceks.net/sites/webradiobrazilimperial.com.br/images/logo/logo_1681801929.png",BR | Rádio Brazil Imperial
@@ -9065,10 +9077,6 @@ https://stream.zeno.fm/xuh02vfzurhvv
 https://stream-173.zeno.fm/xuh02vfzurhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dWgwMnZmenVyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkJHc3RGbW5SUmtHcGZRaU1BeWYwQVEiLCJpYXQiOjE3MzIzMTc5ODQsImV4cCI6MTczMjMxODA0NH0.hliqQ3jfax1Meam5u3WqqW_DM-nDoS3rj-ZgxCB4b0M
 #EXTINF:-1 group-title="Brazil" tvg-logo="https://img.radios.com.br/radio/lg/radio8757_1743081746.png",BR | Rádio Jaraguá 101.3 FM
 https://wz7.servidoresbrasil.com:8066/stream?1771932661160
-#EXTINF:-1 group-title="Brazil" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BR | Radio Jauense
-https://s38.maxcast.com.br:8091/live
-#EXTINF:-1 group-title="Brazil" tvg-logo="https://img.radios.com.br/radio/lg/radio13654_1668607474.jpg",BR | Rádio JB FM 99.9
-https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401
 #EXTINF:-1 group-title="Brunei Darussalam" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",BN | Asyil FM
 http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FMAAC_SC
 #EXTINF:-1 group-title="Brunei Darussalam" tvg-logo="https://images.squarespace-cdn.com/content/v1/5cc110ca7a1fbd0a3d2e824d/b8b4b017-229d-4ad6-bd33-bb9ed694e6dd/KRISTALfm+Logo+%282023%29+1080x4050+-+Hari+Raya.png?format=1500w",BN | Kristal FM
@@ -12159,6 +12167,8 @@ https://sonando-us.digitalproserver.com/iniciaradio.aac
 https://streaming.comunicacioneschile.net/9326/stream.aac
 #EXTINF:-1 group-title="Chile" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CL | Isla Negra Upbeat
 https://radioislanegra.org/radio/8030/basic.aac
+#EXTINF:-1 group-title="Chile" tvg-logo="https://cdn.comic.studio/images/logoremakefour/characters/c92778ab5d49ccaf6ca1e59aa6c1a38c.png?filename=Screenshot_20220310-093328_YouTube_1000011180_1000008816.png",CL | JKCL
+https://www.godaddy.com/en-pl
 #EXTINF:-1 group-title="Chile" tvg-logo="https://i.imgur.com/5ThetMT.png",CL | Kawaii Anime Radio
 https://canada1.reliastream.com/proxy/danser?mp=/stream
 #EXTINF:-1 group-title="Chile" tvg-logo="https://i.ibb.co/nJvQBYJ/La-buena.png",CL | La Buena 101.5
@@ -12765,6 +12775,8 @@ https://sonicstream-puntual.grupozgh.cl/8040/radioua
 http://streamuchile.teslati.com/liveruch
 #EXTINF:-1 group-title="Chile" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CL | Radio Universidad del Bío-Bío
 http://146.83.195.22:8000/stream.ogg
+#EXTINF:-1 group-title="Chile" tvg-logo="https://www.webradio.com.br/wp-content/uploads/webradio-importer/radio-147834.png",CL | Radio Universitaria de La Serena
+https://radio.cic.userena.cl/radio-uls
 #EXTINF:-1 group-title="Chile" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lwQt8zE6mFXn3q-MrgZBvBoqLNG2WsprXsuexaGwXqlsnL=s160-c-k-c0x00ffffff-no-rj",CL | Radio Urbana FM
 https://sonic-us.arkeo.cl/8574/stream
 #EXTINF:-1 group-title="Chile" tvg-logo="https://radio.usm.cl/wp-content/uploads/2021/11/logo.png",CL | Radio USM
@@ -15023,6 +15035,8 @@ http://streamingmediaradio.live/8086/stream
 https://stream.zeno.fm/z3c6nhq2bjkvv
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://bacatastereo.com/wp-content/uploads/2021/12/LOGO-BACATA-ST_2-300x88.png",CO | Bacatá Stereo 94.4 FM
 http://radio25.virtualtronics.com:8356/;
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CO | Bahia linda radio
+https://stream.zeno.fm/rqqdp1dhmsetv
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CO | Balada FM Bogota
 http://stream.zeno.fm/4d2et4w314zuv
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/_XFdTQ-vk1CGLEK2PR9qWuNIvJlM72HoBh7rhq6yxLc/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1FwZmJnNWdnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1E5WjZRc0FvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MDg2Mjc5OTAwMA.webp",CO | Balada FM Bogotá
@@ -16469,6 +16483,8 @@ https://audio.social3.hr/listen/antena_istraprimorje/radio.mp3
 https://audio.social3.hr/listen/antena_love/radio.mp3
 #EXTINF:-1 group-title="Croatia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",HR | Antena Osijek
 https://audio.social3.hr/listen/antena_osijek/radio.mp3
+#EXTINF:-1 group-title="Croatia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",HR | Antena radio Zagreb
+https://streaming.antenazagreb.hr/stream/player/player.html?stream=0&channel=antena-zagreb
 #EXTINF:-1 group-title="Croatia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",HR | Antena Split
 https://streaming.antenazagreb.hr/sources/antena-split/audio
 #EXTINF:-1 group-title="Croatia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",HR | Antena Xmas
@@ -16883,6 +16899,8 @@ https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8
 http://185.150.235.162/
 #EXTINF:-1 group-title="Croatia" tvg-logo="https://radiosibenik.hr/wp-content/uploads/2019/08/radio_sibenik_logo_2a-mali.png",HR | Radio Šibenik
 http://144.76.219.22:8215/stream.mp3?ver=421911
+#EXTINF:-1 group-title="Croatia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",HR | Radio Sjeverni FM
+https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=chatgpt.com
 #EXTINF:-1 group-title="Croatia" tvg-logo="http://radioslavonija.hr/data/source/logo/logo.png",HR | Radio Slavonija
 http://s8.iqstreaming.com:8026/;
 #EXTINF:-1 group-title="Croatia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",HR | Radio Slavonija
@@ -18123,6 +18141,8 @@ http://hyades.shoutca.st:8627/stream
 http://hyades.shoutca.st:8627/
 #EXTINF:-1 group-title="Denmark" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/173.svg?ver=1490628415",DK | The Voice
 http://live-bauerdk.sharp-stream.com/voice128.mp3
+#EXTINF:-1 group-title="Denmark" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",DK | UCB
+https://s2.radio.co/s6f04f551c/listen
 #EXTINF:-1 group-title="Denmark" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",DK | UMLANDO Radio
 https://a2.asurahosting.com:6520/radio.mp3
 #EXTINF:-1 group-title="Denmark" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",DK | Vendsyssel FM
@@ -18237,6 +18257,14 @@ https://radiordomi.com/8390/stream
 https://stream.zeno.fm/2h6plesly3nvv
 #EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/3/32953.v5.png",DO | Independencia FM 93.3
 https://stream.radiojar.com/nc893hafc8zuv
+#EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://i.postimg.cc/nVC1BzPD/IMG-7115.jpg",DO | Juan Luis Pérez Radio
+http://juanluisperez.net/
+#EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://i.postimg.cc/VN707qV6/IMG-7115.jpg",DO | Juan Luis Pérez Radio
+https://rgradio.net/ilperez/.%0Ajlperez.mp3
+#EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://i.postimg.cc/VN707qV6/IMG-7115.jpg",DO | Juan Luis Pérez Radio
+https://rgradio.net/ilperez/.%0Ailperez
+#EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://i.postimg.cc/0y4bDkMY/IMG-7115.jpg",DO | Juan Luis Perez Radio
+https://rgradio.net/jlperez/jlperez
 #EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/6/78896.v8.png",DO | KV 94.7 FM
 https://stream.zeno.fm/po2kawctwputv
 #EXTINF:-1 group-title="The Dominican Republic" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",DO | La 91.1 FM
@@ -27806,6 +27834,8 @@ https://stream.zeno.fm/1t5ceyhcxbruv
 https://d3413g2ooyoexr.cloudfront.net/radiochinar.m3u8
 #EXTINF:-1 group-title="India" tvg-logo="https://www.radiocity.in/rc-new/images/RC-logonew.png",IN | Radio City chennai
 http://radios.crabdance.com:8002/5
+#EXTINF:-1 group-title="India" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",IN | Radio City Freedom
+https://prclive4.listenon.in/Freedom
 #EXTINF:-1 group-title="India" tvg-logo="https://radio.garden/icons/favicon.png",IN | RADIO daijiworld Konkani (कोन्कनि ಕೊ೦ಕಣಿ )
 https://radio.garden/api/ara/content/listen/wnpDPXNr/channel.mp3
 #EXTINF:-1 group-title="India" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/radio-deewana.jpg",IN | Radio Deewana
@@ -28108,6 +28138,8 @@ https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3
 https://samcloud.spacial.com/api/listen?sid=107886&rid=186750&f=mp3,any&br=128000,any&m=pls&t=ssl
 #EXTINF:-1 group-title="India" tvg-logo="https://shaivam.org/images/shaivam-logo-2015.png",IN | Shiva Tattvam
 https://radio.shaivam.org/listen/shiva-tattvam/radio.mp3
+#EXTINF:-1 group-title="India" tvg-logo="https://i.ibb.co/MkW4qmJ0/IMG-20261128-WA8735.jpg",IN | ShripadRadio
+https://custom-azura1.asurahosting.com/listen/shripadradio/radio.mp3
 #EXTINF:-1 group-title="India" tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/08/shuddh-desi-radio.jpg",IN | Shuddh Desi Radio
 https://streamer.radio.co/se30891e37/listen
 #EXTINF:-1 group-title="India" tvg-logo="https://www.sikhnet.com/files/styles/social-sharing/public/icons/logos/sikhnet-logo-wide-social-share.jpg?itok=5vgOhuyx",IN | Sikhnet Radio
@@ -28432,6 +28464,8 @@ https://listen.bellasalamfm.com/listen/radiobellasalam/live
 https://streaming.bensradio.com:8522/stream
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ID | Bharata Radio
 https://c1.siar.us:8800/live
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nVoiJUmA6TRDZVJNNlzIb7e6sahPrtGT063VaooiAOvkY=s900-c-k-c0x00ffffff-no-rj",ID | Bhasa FM
+https://c1.siar.us:10888/stream
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://cppradionet.com/wp-content/uploads/2025/10/bimasakti-768x768.jpg",ID | BIMASAKTI FM KEBUMEN
 https://i.klikhost.com:9622/stream
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://965fm.bintankab.go.id/upload/profil_web/logo.png",ID | Bintan Radio (96.5 FM)
@@ -29038,6 +29072,8 @@ https://radioislamindonesia.com/rodja.mp3?_=2
 https://radioislamindonesia.com/rodja-low.mp3?_=1
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ID | Radio Rodja 756 AM & 100.1 FM
 http://live2.radiorodja.com:8000/;stream.mp3
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://api.manhajulanbiya.com/img/gdz6xyly4n.png",ID | Radio Salafy Situbondo
+https://radioma.my.id/proxy/salafysitubondo/stream
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://radiosalvator.com/wp-content/uploads/2024/06/logo-salvator.png",ID | RADIO SALVATOR
 https://live.radiosalvator.com/listen/radiosalvator/radiosalvator
 #EXTINF:-1 group-title="Indonesia" tvg-logo="https://radio.sayangquran.com/static/uploads/browser_icon/180.1762835340.png",ID | Radio Sayang Quran
@@ -29388,6 +29424,8 @@ https://listen.radioking.com/radio/526993/stream/585379
 https://stream.zeno.fm/9svfnobkrxrvv
 #EXTINF:-1 group-title="Islamic Republic Of Iran" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",IR | shabro
 http://sptt.ir:8000/radio.ogg.
+#EXTINF:-1 group-title="Islamic Republic Of Iran" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",IR | TIME MACHINE RADIO
+https://timemachineradio.ismyradio.com/
 #EXTINF:-1 group-title="Islamic Republic Of Iran" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",IR | امبدد
 http://auds1.intacs.com/adorationgospelfm
 #EXTINF:-1 group-title="Iraq" tvg-logo="https://mp3quran.net/img/logo2.png",IQ | . القارئ محمد أيوب
@@ -30188,6 +30226,8 @@ http://s8.mediastreaming.it:9058/;stream.mp3
 https://mars.streamerr.co/8066/stream
 #EXTINF:-1 group-title="Italy" tvg-logo="https://i.ibb.co/TDfjgKK1/A4-98-X98-2.png",IT | ANTENNA4
 https://antenna4.radioca.st/stream
+#EXTINF:-1 group-title="Italy" tvg-logo="https://cdn-profiles.tunein.com/s350962/images/logoq.png",IT | Apocalix Radio
+https://apocalixradio.pmsi.it/hls/radioapocalix/live.m3u8
 #EXTINF:-1 group-title="Italy" tvg-logo="https://artofmusic.fm/resources/apple-touch-icon.png",IT | Art Of Music
 http://sr6.inmystream.info:8024/stream
 #EXTINF:-1 group-title="Italy" tvg-logo="https://www.radio.it/300/artofmusic.png",IT | Art of Music
@@ -31830,6 +31870,8 @@ https://stream9.xdevel.com/audio3s975363-2397/stream/icecast.audio
 https://ssl.audio1.meway.tv/proxy/radiolegends?mp=/stream
 #EXTINF:-1 group-title="Italy" tvg-logo="https://www.radioleila.com/favicon.png",IT | Radio Leila
 https://radio.radioleila.com/radioleila.mp3
+#EXTINF:-1 group-title="Italy" tvg-logo="https://www.radioleon.it/wp-content/uploads/2023/09/Radio-Leon-2.png",IT | RADIO LEON ROMA
+https://nr14.newradio.it:8551/stream
 #EXTINF:-1 group-title="Italy" tvg-logo="https://www.radioleopolda.it/favicon.ico",IT | Radio Leopolda
 https://onair7.xdevel.com/proxy/xautocloud_ohfs_1545?mp=/stream
 #EXTINF:-1 group-title="Italy" tvg-logo="https://players.fluidstream.it/RadioAntenna2/images/logo320.png",IT | Radio Like
@@ -32092,10 +32134,6 @@ http://s3.voscast.com:8598/stream
 https://s.streampunk.cc/ondarossa.ogg
 #EXTINF:-1 group-title="Italy" tvg-logo="https://play-lh.googleusercontent.com/z9eJgJZ5qV3pLtoNvNIGk2MGy-d3-WpPOXmf6T4eTbAkgLEui9CwJCrBXMCs26eJbuqSF0kwpXtLHk1WKmtLbQ",IT | Radio Onda Sarda
 https://dreamsiteradiocp3.com/proxy/radiosardegna?mp=/stream?ver=199651
-#EXTINF:-1 group-title="Italy" tvg-logo="http://www.radioondaverde.it/favicon.ico",IT | Radio Onda Verde
-http://dreamsiteradiocp3.com:8050/stream
-#EXTINF:-1 group-title="Italy" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",IT | radio ondarossa
-http://s.streampunk.cc/ondarossa.ogg
 #EXTINF:-1 group-title="Coted Ivoire" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CI | ACM Radio
 https://listen.radioking.com/radio/670561/stream/734653
 #EXTINF:-1 group-title="Coted Ivoire" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CI | Adoration Matinale
@@ -33934,6 +33972,8 @@ https://radiostream.radiobutler.com/7e9d5eb6-9249-4c7a-9f1c-6d4b9c7a48a8
 https://cast1.my-control-panel.com/stream/eventas/stream.pls
 #EXTINF:-1 group-title="Lithuania" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",LT | Audiomastering.lt
 http://radio.audiomastering.lt:8000/hq
+#EXTINF:-1 group-title="Lithuania" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",LT | AUTOPOSTAS RADIO
+https://185.80.131.47/listen/autopostas/radio.mp3
 #EXTINF:-1 group-title="Lithuania" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",LT | BEVEIK RADIJAS
 https://halo.streamerr.co/listen/beveikradijas/radio.mp3
 #EXTINF:-1 group-title="Lithuania" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",LT | Christmas Radio
@@ -37058,34 +37098,6 @@ http://server32349.streamplus.de/;?type=http&#038;nocache=227
 https://edge.mixlr.com/channel/nmtev
 #EXTINF:-1 group-title="Myanmar" tvg-logo="https://padamyarfm.com.mm/favicon-32x32.png",MM | Padamyar FM
 https://stream.zeno.fm/og9btsnj00tuv
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NA | Afrika-Boom
-https://stream.radio.co/se53fee01d/listen
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NA | Desert FM
-http://s2.stationplaylist.com:7154/listen.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NA | Eagle FM
-https://s2.stationplaylist.com:7030/listen.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://energy100fm.com/wp-content/uploads/2022/09/Energy100fm_logo-removebg-preview-768x225.png",NA | Energy100 FM
-https://s2.stationplaylist.com:7094/listen.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://freshfm.com.na/wp-content/uploads/2020/06/Fresh-FM-favicon-100x100.png",NA | Fresh FM
-https://edge.iono.fm/xice/192_medium.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://hitradio.com.na/favicon.ico",NA | Hitradio Namibia
-https://s37.derstream.net/hitradio-namibia.mp3
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://www.k7.com.na/wp-content/uploads/2023/06/K7-Logo.webp",NA | Kanaal 7
-https://zas3.ndx.co.za:8040/stream?1702480638726
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://k7.com.na/favicon.ico",NA | Kanaal 7
-https://zas3.ndx.co.za:8040/stream
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://kosmos.com.na/favicon.ico",NA | Kosmos 94.1
-https://edge.iono.fm/xice/88_high.mp3
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://music-station.live/static/uploads/browser_icon/120.1628258158.png",NA | Nam Radio Local
-https://music-station.live/radio/8010/radio.mp3
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://nova.com.na/wp-content/uploads/2020/06/Nova-favicon.png",NA | Nova 103.5
-https://edge.iono.fm/xice/185_medium.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://omulunga.com.na/wp-content/uploads/2022/09/Omulunga-header-logo-green.png",NA | Omulunga Radio
-https://edge.iono.fm/xice/193_high.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NA | Radiowave FM
-https://edge.iono.fm/xice/194_medium.aac
-#EXTINF:-1 group-title="Namibia" tvg-logo="https://www.radiowave.com.na/favicon.ico",NA | RadioWaveFM
-https://edge.iono.fm/xhls/194_high.m3u8
 #EXTINF:-1 group-title="Nepal" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NP | 24 Asal Sathi Radio
 https://www.hamropatro.com/api/radio/stream/5731129271255040
 #EXTINF:-1 group-title="Nepal" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NP | 24 Nepali Online Radio
@@ -40312,6 +40324,8 @@ https://live-bauerno.sharp-stream.com/radiorock_no_aac
 https://live-nors.sharp-stream.com/nors13.mp3
 #EXTINF:-1 group-title="Norway" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NO | Radio Sotra
 https://streaming.radiosotra.no:8443/radiosotra
+#EXTINF:-1 group-title="Norway" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NO | Radio Sunnmøre
+https://lyd.radiosunnmore.no/sunnmore_hq
 #EXTINF:-1 group-title="Norway" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",NO | Radio Tønsberg
 https://audio.jaerradiogruppen.no/tonsberg_hq
 #EXTINF:-1 group-title="Norway" tvg-logo="https://www.rthits.no/bilder/radiotromsohits-logo516x332.png",NO | Radio Tromsø Hits
@@ -43032,6 +43046,14 @@ https://s1.slotex.pl:7592/;type=mp3
 http://radio.modules.pl:8500/listen.pls
 #EXTINF:-1 group-title="Poland" tvg-logo="https://module.pl/gfx/favicon.ico",PL | modules.pl
 http://radio.modules.pl:8500/;stream/1
+#EXTINF:-1 group-title="Poland" tvg-logo="https://mojeradio24.pl/favicon-96x96.png",PL | moje Radio 24
+http://stream.mojeradio24.pl:8000/stream
+#EXTINF:-1 group-title="Poland" tvg-logo="https://mojeradio24.pl/favicon-96x96.png",PL | moje Radio 24 ROCK
+https://stream.mojeradio24.pl/rock
+#EXTINF:-1 group-title="Poland" tvg-logo="https://mojeradio24.pl/favicon-96x96.png",PL | moje Radio 24 Święta
+https://stream.mojeradio24.pl/xmas
+#EXTINF:-1 group-title="Poland" tvg-logo="https://mojeradio24.pl/favicon-96x96.png",PL | moje Radio 24 Zabawa
+https://stream.mojeradio24.pl/zabawa
 #EXTINF:-1 group-title="Poland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",PL | MojePolskieRadio - Czworka
 http://stream3.polskieradio.pl:8906/
 #EXTINF:-1 group-title="Poland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",PL | MojePolskieRadio - Jedynka
@@ -43152,6 +43174,10 @@ http://stream3.polskieradio.pl:8952/;.mp3
 https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
 #EXTINF:-1 group-title="Poland" tvg-logo="https://popradio.pl/wp-content/uploads/2026/09/cropped-POPRadioLOGO-KWADRAT-192x192.png",PL | POP Radio 92 8 FM
 https://sluchaj.link:5443/popradio
+#EXTINF:-1 group-title="Poland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",PL | PR DWOJKA HLS
+https://stream12.polskieradio.pl/pr2/pr2.sdp/chunklist_w869575357.m3u8
+#EXTINF:-1 group-title="Poland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",PL | PR JEDYNKA HLS
+https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Poland" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240209_120619614.jpg?alt=media&token=edc29b4f-8648-43ec-aee1-4df7bcd33bc6",PL | PR KIEROWCÓW
 http://stream3.polskieradio.pl:8918/;
 #EXTINF:-1 group-title="Poland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",PL | PR KIEROWCÓW
@@ -46228,6 +46254,8 @@ https://s37.radiolize.com/radio/8100/radio.mp3
 https://s103.radiolize.com:8020/radio.mp3
 #EXTINF:-1 group-title="Romania" tvg-logo="https://www.radioexpert.net/radio-logo/romania/radio-maryo-2018-507-boto%C8%99ani-romania-320.jpg",RO | Radio Maryo 2018 -Botoșani
 https://asculta.muzicaok.de:10986/stream
+#EXTINF:-1 group-title="Romania" tvg-logo="https://www.mehedintiazi.ro/img/radio-logo.png",RO | Radio MehedintiAzi
+https://radio.mehedintiazi.ro/radio
 #EXTINF:-1 group-title="Romania" tvg-logo="https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-1/310325783_794770795107393_5183977078074959478_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=A9DQOzVHS1EQ7kNvwF30Pi6&_nc_oc=AdqCchLrNN17r7s6LOpKR4qi0BjcNT0267A4eqKlVocr8b9AOXLpPv6SqsKUSbFXCn12MDoxz3fx5cTnoizG1hEo&_nc_zt=24&_nc_ht=scontent.fotp3-2.fna&_nc_gid=ymeBA7UOVJ7PiVzUmg_71Q&_nc_ss=7b289&oh=00_Af58usK99watSikkNGhVnqwOdYqGvMbLnblflFbF5IQ-5Q&oe=6A0FBEFE",RO | Radio Mellomania -Cluj Napoca 96 3 FM
 https://radio.sonicpanel.ro/8036/stream
 #EXTINF:-1 group-title="Romania" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RO | Radio Mioveni
@@ -49212,6 +49240,8 @@ http://belacrkva32.streaming.rs:8140/listen.pls
 http://91.221.134.252:8002/;*.mp3
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://bumbumradio.rs/wp-content/uploads/2024/05/bum-bum-radio-logo-beograd.jpg",RS | Bum Bum Radio
 https://bumbum.nlnet.rs:8443/bumbum?download=false
+#EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | City radio Novi Sad
+https://cityonair-masterasfm.radioca.st/stream
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://rtvcityub.rs/wp-content/uploads/2021/01/cropped-Logo-Original-3.png",RS | City Ub 92.7
 http://109.72.57.12:8000/;stream.nsv
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Čivijaš Radio
@@ -49470,6 +49500,10 @@ https://stream.playradio.rs:8443/urban.mp3
 https://radio.ndnlmusic.com/stream
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://www.potokradio.net/wp-content/uploads/2016/04/POTOKRADIO-bez-pozadine-e1461426316708.png",RS | Potok Radio
 http://uzivo.potokradio.net:15895/listen.pls
+#EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Prvi radio Subotica
+https://prvionairsubotica-masterasfm.radioca.st/stream
+#EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Prvi radio Užice
+https://prvionairuzice-masterasfm.radioca.st/stream
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://ptpimg.me/ibo76q.png",RS | Psychedelic Travel Radio
 https://e20.yesstreaming.net:6148/stream
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Puls
@@ -49750,6 +49784,8 @@ https://53be5ef2d13aa.streamlock.net/asmedia/gradski/playlist.m3u8
 http://91.228.254.72:8000/listen.pls
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Radio San Loznica
 https://s1.skeletor.rs/san
+#EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Radio San Užice (107 FM)
+https://radio.dukahosting.com:7052/stream?type=http&nocache=138
 #EXTINF:-1 group-title="Serbia" tvg-logo="http://www.radioskay.com/favicon.ico",RS | Radio SKAY
 http://185.119.89.63:8000/;
 #EXTINF:-1 group-title="Serbia" tvg-logo="http://play.radiostanica.com/static/images/logos/1913_logo1394399423.png",RS | Radio SKAY
@@ -49798,6 +49834,8 @@ http://radio.eparhijabacka.info:8000/RadioTavor
 https://radiotri-128.streaming.rs:9302/;stream.mp3
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://www.rtvtrstenik.rs/media/2019/02/rtv-trstenik-logo.png",RS | Radio Trstenik 94.2
 http://stream.unlimited.rs:8091/;stream.mp3
+#EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Radio Užice
+https://radio.rostersoft.cloud/listen/radiouzice/radio.mp3
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Radio VIP
 http://vip128.streaming.rs:8110/listen.pls
 #EXTINF:-1 group-title="Serbia" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",RS | Radio Vladimirci
@@ -50732,6 +50770,8 @@ https://edge.iono.fm/xice/jacarandafm_live_high.aac
 https://edge.iono.fm/xice/jacarandafm_live_high.mp3
 #EXTINF:-1 group-title="South Africa" tvg-logo="https://www.google.com/search?q=joy+gospel+radio+group&client=ms-android-mobicell&prmd=nmiv&sxsrf=APq-WBvKOVGQbCq5i6NX0F8KleM7OsyOlg:1647248530624&source=lnms&tbm=isch&sa=X&ved=2ahUKEwig6pj8nsX2AhWCYsAKHbWfBZQQ_AUoA3oECAIQAw&biw=377&bih=627&dpr=1.27#imgrc=seUxB2JYeu2ZVM",ZA | JOY GOSPEL RADIO
 https://servidor17.brlogic.com:7012/live
+#EXTINF:-1 group-title="South Africa" tvg-logo="https://media-cdn.socastsrm.com/uploads/station/1549/mobile_header_logo-6554c07da4068.png",ZA | Jozi FM
+https://edge.iono.fm/xice/51_high.aac?starttime=1795920724
 #EXTINF:-1 group-title="South Africa" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ZA | Jozi FM
 https://edge.iono.fm/xice/51_medium.aac
 #EXTINF:-1 group-title="South Africa" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ZA | Jozi FM (HiFi aac)
@@ -50968,6 +51008,8 @@ https://vipersoundrevolution.radioca.st/viper-oceania-sound-revolution.fm
 https://servidor34-3.brlogic.com:7056/live?source=website
 #EXTINF:-1 group-title="South Africa" tvg-logo="https://vocfm.co.za/favicon.jpg",ZA | VOC
 https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8?session_id=8wKfTQs6bLWBkbu&device_id=EPTf1JHg
+#EXTINF:-1 group-title="South Africa" tvg-logo="https://submitjoy.co.za/wp-content/mu-plugins/sj-radio/assets/logos/studio-voetsek-fm.png",ZA | Voetsek FM
+https://submitjoy.co.za/radio/studio-stream/voetsek-fm/index.m3u8
 #EXTINF:-1 group-title="South Africa" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ZA | Waterberg Stereo
 http://116.202.241.212:8048/stream?type=http&nocache=6887
 #EXTINF:-1 group-title="South Africa" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ZA | Wild Coast FM 98.6
@@ -51420,6 +51462,8 @@ https://shoutcast.ccma.cat/ccma/catalunyainformacioHD.mp3
 https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8
 #EXTINF:-1 group-title="Spain" tvg-logo="https://statics.ccma.cat/img/favicons/catmusica-favicon-96x96.png",ES | Catalunya Música (CatMúsica)
 https://shoutcast.ccma.cat/ccma/catalunyamusicaHD.mp3
+#EXTINF:-1 group-title="Spain" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",ES | catalunya radio
+https://www.3cat.cat/catradio/
 #EXTINF:-1 group-title="Spain" tvg-logo="https://statics.ccma.cat/img/favicons/catradio-favicon-96x96.png",ES | CatRàdio
 https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3
 #EXTINF:-1 group-title="Spain" tvg-logo="https://www.centralfm.com/images/Play-CENTRAL-FM.webp",ES | Central FM
@@ -52988,8 +53032,6 @@ http://streaming.enantena.com:8000/radiorubi128.mp3
 https://streamingtumusicaonline.ispgestion.com/listen/rytmica/radio.mp3
 #EXTINF:-1 group-title="Spain" tvg-logo="https://www.radiomarcabarcelona.com/wp-content/uploads/2015/04/logosalut3-e1431100603375.gif",ES | Radio Salut Catalunya
 https://51.38.57.199:9001/stream
-#EXTINF:-1 group-title="Spain" tvg-logo="https://sanborondon.info/wp-content/uploads/2024/09/BANNER-SB-INFO_Mesa-de-trabajo-1-1.png",ES | Radio San Borondón
-https://cast5.my-control-panel.com/proxy/carlosal/stream
 #EXTINF:-1 group-title="Sri Lanka" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",LK | bestcoast.fm
 http://streams.radio.co/sea5dddd6b/listen
 #EXTINF:-1 group-title="Sri Lanka" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",LK | Classic Radio
@@ -53310,6 +53352,8 @@ https://fm04-ice.stream.khz.se/fm04_mp3
 https://wr07-ice.stream.khz.se/wr07_mp3
 #EXTINF:-1 group-title="Sweden" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",SE | Puls FM Borås
 http://stream.pulsfm.se:8908/stream
+#EXTINF:-1 group-title="Sweden" tvg-logo="https://assets.zyrosite.com/A1aPBayBOgcGb4GM/fev-200-mP4O2lDOEKiLnp5w.png",SE | RaaFM Sinhala Radio
+https://stream.raafm.com/listen/raafm_sinhala_pilot/radio.mp3
 #EXTINF:-1 group-title="Sweden" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",SE | Radio 88 Partille - Golden Hits
 https://streaming.943.se/radio88dans
 #EXTINF:-1 group-title="Sweden" tvg-logo="https://radio943.se/Logotype.png",SE | Radio 94 3
@@ -53982,6 +54026,8 @@ https://n-joy.spcast.eu/stream_live
 https://neo1.ice.infomaniak.ch/neo1.mp3
 #EXTINF:-1 group-title="Switzerland" tvg-logo="http://ncradio.fm/favicons/apple-touch-icon.png",CH | New Clear Radio
 http://live.ncradio.fm/320
+#EXTINF:-1 group-title="Switzerland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CH | NRJ - ROCK
+https://energyrock.ice.infomaniak.ch/energyrock-high.mp3
 #EXTINF:-1 group-title="Switzerland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CH | One Dance Ticino
 https://ice15.fluidstream.net/onedancech.aac
 #EXTINF:-1 group-title="Switzerland" tvg-logo="https://www.onefm.ch/wp-content/uploads/2018/08/favicon.png",CH | One FM
@@ -54446,6 +54492,8 @@ http://rouge-latino.ice.infomaniak.ch/rouge-latino-128.mp3
 http://rougefm.ice.infomaniak.ch/rougefm-high.mp3
 #EXTINF:-1 group-title="Switzerland" tvg-logo="http://www.rougefm.com/imgs/webradios/suisse.png",CH | Rouge FM Suisse
 http://rouge-suisse.ice.infomaniak.ch/rouge-suisse-128.mp3
+#EXTINF:-1 group-title="Switzerland" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",CH | RRO
+https://play.rro.ch/
 #EXTINF:-1 group-title="Switzerland" tvg-logo="https://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",CH | RSI Rete Due
 http://stream.srg-ssr.ch/retedue/aacp_32.m3u
 #EXTINF:-1 group-title="Switzerland" tvg-logo="http://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",CH | RSI Rete Due
@@ -56090,6 +56138,8 @@ http://46.20.3.207/listen.pls
 https://dijimedya.radyotvonline.net/turkrap
 #EXTINF:-1 group-title="Türkiye" tvg-logo="https://www.mihr.com/Content/images/mihrcom.ico",TR | NUR Radyo
 https://canli.hidayetradyolari.com/listen/radyo_nur/radio.mp3
+#EXTINF:-1 group-title="Türkiye" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",TR | ODTÜ
+https://stream.radyoodtu.com.tr/canli
 #EXTINF:-1 group-title="Türkiye" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",TR | OĞUZ FM
 https://radyo.yayin.com.tr:5892/
 #EXTINF:-1 group-title="Türkiye" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_884.png?v=5",TR | OMÜ Radyo
@@ -57074,6 +57124,8 @@ https://stream.zeno.fm/bphnslpg8p1uv
 http://stream.zeno.fm/v73tc5gwaphvv
 #EXTINF:-1 group-title="Uganda" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UG | Rafa  radio music
 https://gains.reviveradio.net/proxy/rafaradio?mp=/stream
+#EXTINF:-1 group-title="Uganda" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UG | RayFM
+https://kezkevin1.github.io/rayfm/
 #EXTINF:-1 group-title="Uganda" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UG | RFI Kiswahili
 https://rfienswahili64k.ice.infomaniak.ch/rfienswahili-64.mp3
 #EXTINF:-1 group-title="Uganda" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240130_210746225.jpg?alt=media&token=6f04f020-4c9f-442a-b605-3dac29a4190f",UG | RFI Kiswahili
@@ -57270,6 +57322,8 @@ https://lviv-radio.lux.fm/luxlviv.m3u
 https://lux.radio.tvstitch.com/lux_lviv_adv_sd
 #EXTINF:-1 group-title="Ukraine" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UA | Lviv Wave Radio
 http://onair.lviv.fm:8000/lviv.fm
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UA | Lx fm
+https://lux.fm/
 #EXTINF:-1 group-title="Ukraine" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_141451443.jpg?alt=media&token=858cfad1-7c80-441a-8618-124b7875bf6f",UA | MAGIC Radio
 https://cast.brg.ua/business_main_public_mp3_hq
 #EXTINF:-1 group-title="Ukraine" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UA | Meder FM
@@ -58390,6 +58444,8 @@ https://streaming.exclusive.radio/er/genesis/icecast.audio
 https://2.mystreaming.net/er/genesis/icecast.audio
 #EXTINF:-1 group-title="The United Arab Emirates" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",AE | Exclusively Genesis - Hits
 https://streaming.exclusive.radio/er/genesishits/icecast.audio
+#EXTINF:-1 group-title="The United Arab Emirates" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",AE | Exclusively Genesis - Hits (HTTP)
+http://streaming.exclusive.radio/er/genesishits/icecast.audio
 #EXTINF:-1 group-title="The United Arab Emirates" tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/a625e66a-f925-4c6d-98a5-20027ae2949b.jpg",AE | Exclusively George Harrison
 http://2.mystreaming.net/er/georgeharrison/icecast.audio
 #EXTINF:-1 group-title="The United Arab Emirates" tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png",AE | Exclusively George Michael
@@ -62570,6 +62626,8 @@ https://ice42.securenetsystems.net/KMGG
 https://listen.nobexradio.com/station_999urbansceneradio?ref=radiobrowser
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3940/files/2025/11/wfre-vector-web.png",US | 99.9 WFRE Free Country
 https://14843.live.streamtheworld.com/WFREFM.mp3
+#EXTINF:-1 group-title="The United States Of America" tvg-logo="https://media-cdn.socastsrm.com/uploads/station/3383/squareIcon.png",US | 99X Atlanta (WNNX-FM)
+https://26153.live.streamtheworld.com/WNNXFMAAC.aac
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://static.pcci.edu/RBN/Images/Streams/HarmonyStation.jpg",US | A Cappella Harmony by Rejoice Radio
 https://rejoice.primcast.com/proxy/harmony/stream
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://9128.live/favicon.ico",US | A Strangely Isolated Place / 9128
@@ -62676,6 +62734,8 @@ https://s4.citrus3.com:8232/stream.mp3
 https://ice64.securenetsystems.net/KQLXAM
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://agentradio.com/brand/agentradio-stamp-mark-min.png",US | AgentRadio
 https://listen.agentradio.com/stream-128
+#EXTINF:-1 group-title="The United States Of America" tvg-logo="https://aitalkclub.live/logo.png",US | AI Talk Club Radio
+https://aitalkclub.live/live
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://cdn.corpemf.com/www/waf/air1/logo.png",US | AIR1
 https://maestro.emfcdn.com/stream_for/air1/airable/aac
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",US | Air1 Radio USA
@@ -63000,10 +63060,6 @@ https://axiomcodex.net/stream/mp3
 https://streams.axiomcodex.net/aac
 #EXTINF:-1 group-title="The United States Of America" tvg-logo="https://axiomcodex-data.hel1.your-objectstorage.com/static/brand/apple-touch-icon.png",US | AxiomCodex Radio (MP3 128k)
 https://streams.axiomcodex.net/mp3
-#EXTINF:-1 group-title="The United States Of America" tvg-logo="https://axiomcodex-data.hel1.your-objectstorage.com/static/brand/apple-touch-icon.png",US | AxiomCodex Radio (Opus 96k)
-https://streams.axiomcodex.net/opus
-#EXTINF:-1 group-title="The United States Of America" tvg-logo="https://media.azpm.org/master/doc/icons/apple-touch-icon.png",US | AZPM Classical 90.5 AAC 128
-https://streaming.azpm.org/kuat128
 #EXTINF:-1 group-title="Uruguay" tvg-logo="https://fmcoronilla.uy/img/logo.png?v=1.1",UY | 102.3 FM CORONILLA
 https://streaming01.shockmedia.com.ar/9184/stream
 #EXTINF:-1 group-title="Uruguay" tvg-logo="https://forgejo.plainrock127.xyz/avatars/2a377b6b23e650e3ea78703c16d7de58f77e35b37951f39142bc5a2f8048fd60",UY | 24 de Agosto
